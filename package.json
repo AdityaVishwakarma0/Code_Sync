@@ -1,0 +1,16 @@
+{
+  "name": "code-sync-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Code Sync — real-time collaborative code editor (npm-friendly local setup)",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -k -n server,client -c blue,green \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
