@@ -1,4 +1,4 @@
-# Code Sync — Local Setup (npm)
+# Code Sync
 
 A real-time collaborative code editor with user accounts, saved files, and an admin dashboard.
 Two services: a React + Vite **client** and an Express + Socket.IO + MongoDB **server**.
